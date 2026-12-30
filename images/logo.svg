@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="FREE CUBA ALLIANCE">
+<title>FREE CUBA ALLIANCE</title>
+<defs><clipPath id="fca-clip"><circle cx="60" cy="60" r="53"/></clipPath></defs>
+<circle cx="60" cy="60" r="60" fill="#fff"/>
+<g clip-path="url(#fca-clip)">
+<rect width="120" height="120" fill="#0b2f8a"/>
+<rect y="24" width="120" height="14" fill="#fff"/>
+<rect y="52" width="120" height="14" fill="#fff"/>
+<path d="M60 6 136 116H-16z" fill="#fff"/>
+<path d="M60 18 128 116H-8z" fill="#d7142a"/>
+</g>
+<polygon fill="#fff" points="60.00,51.00 65.41,66.56 81.87,66.89 68.75,76.84 73.52,92.61 60.00,83.20 46.48,92.61 51.25,76.84 38.13,66.89 54.59,66.56"/>
+</svg>
